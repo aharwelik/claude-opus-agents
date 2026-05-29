@@ -60,6 +60,6 @@ CI validates every agent on each push: well-formed frontmatter, required keys (`
 ## Author
 
 **Anthony Harwelik** — security & AI engineering
-📧 [aharwelik@gmail.com](mailto:aharwelik@gmail.com) · 🐙 [github.com/aharwelik](https://github.com/aharwelik)
+[aharwelik@gmail.com](mailto:aharwelik@gmail.com) · [github.com/aharwelik](https://github.com/aharwelik)
 
 <sub>© 2026 Anthony Harwelik · MIT License · Sharp scopes, hard rules, evidence-first.</sub>
